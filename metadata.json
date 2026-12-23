@@ -1,0 +1,6 @@
+{
+  "name": "CashQuest Radar",
+  "description": "Autonomous free-entry gaming opportunity intelligence, terms auditing, and payout evidence research terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

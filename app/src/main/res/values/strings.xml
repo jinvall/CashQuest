@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">CashQuest Radar</string>
+    <string name="nav_radar">Radar</string>
+    <string name="nav_rankings">Rankings</string>
+    <string name="nav_explorer">Explorer</string>
+    <string name="nav_research">Research</string>
+    <string name="nav_vault">Tracker</string>
+    <string name="nav_settings">Settings</string>
+    <string name="brand_subtitle">Autonomous Free-Entry Intelligence Terminal</string>
+    <string name="action_run_scan">Run Discovery Scan</string>
+    <string name="action_export">Export Report</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_open_source">Open source URL</string>
+    <string name="disclaimer_banner">Research intelligence only. No gambling, wagering, or account automation. Payout credibility ≠ probability of winning.</string>
+    <string name="empty_database_title">Radar Database Initialized</string>
+    <string name="empty_database_body">No fabricated listings are preloaded. Run a live discovery scan, crawl a public HTTPS URL or sitemap, or connect an optional backend API to populate verified records.</string>
+    <string name="notification_channel_name">Radar Intelligence Alerts</string>
+    <string name="notification_channel_desc">Alerts for new discoveries, eligibility changes, expiring promotions, and payout evidence updates.</string>
+</resources>
